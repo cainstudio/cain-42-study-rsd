@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "rsd-rsi-decidability-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/",
+   "decision_id": "fd_0c1bc3aeca7b477c9acfd3d5",
+   "ip_flagged": 0,
+   "merkle_root": "0c531c1006e3e1f6163d42ea6b5b263bce91974da731e1e3c203c16d4fb25b3e",
+   "seal_label": "OMEGA-000000995",
+   "seal_number": 995,
+   "sealed_at": "2026-11-30T07:56:32Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_rsd_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "rsd-rsi-decidability-2026-11-30",
+  "seal": "OMEGA-000000995",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T07:56:32Z",
+  "sealed_merkle_root": "0c531c1006e3e1f6163d42ea6b5b263bce91974da731e1e3c203c16d4fb25b3e",
+  "root_matches": true,
+  "study_verdict": "RSI_DECIDABILITY_AUDITED"
+ }
+]
